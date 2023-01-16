@@ -9,3 +9,5 @@ coverage/
 rdoc/
 doc/
 Gemfile.lock
+config.bat
+node_modules
